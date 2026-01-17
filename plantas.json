@@ -1,0 +1,114 @@
+{
+  "plants": {
+    "01_jiboia": {
+      "nome": "Jiboia",
+      "cientifico": "Epipremnum aureum",
+      "descricao": "Planta trepadeira muito resistente, ideal para estantes altas ou suspensa. Possui folhas em formato de coração e é conhecida por sua capacidade de purificar o ar. É uma das plantas mais fáceis de cuidar.",
+      "dificuldade": "Fácil",
+      "agua": "Médio (Solo úmido, 2x sem)",
+      "luz": "Meia-sombra / Luz Difusa",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 7,
+      "foto": "https://cdn.awsli.com.br/600x450/1112/1112786/produto/53378674/3b9dc65dc5.jpg"
+    },
+    "02_zamioculca": {
+      "nome": "Zamioculca",
+      "cientifico": "Zamioculcas zamiifolia",
+      "descricao": "Perfeita para corredores e banheiros com pouca luz. Suas folhas brilham e ela exige pouquíssima atenção, sendo muito tolerante ao esquecimento de rega. Ideal para quem está começando a cultivar plantas.",
+      "dificuldade": "Muito Fácil",
+      "agua": "Baixo (1x a cada 15 dias)",
+      "luz": "Sombra / Baixa Luz",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 15,
+      "foto": "https://penhabelplantas.com.br/wp-content/uploads/2024/09/IMG_6941-scaled.jpg"
+    },
+    "03_espada_sao_jorge": {
+      "nome": "Espada-de-São-Jorge",
+      "cientifico": "Dracaena trifasciata",
+      "descricao": "Clássica e extremamente resistente, é famosa por suas propriedades de purificação do ar. Suas folhas rígidas e verticais a tornam uma peça decorativa elegante e de baixíssima manutenção, adaptando-se a quase qualquer nível de luz.",
+      "dificuldade": "Muito Fácil",
+      "agua": "Baixo (Só quando seco)",
+      "luz": "Sol / Luz Difusa / Sombra",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 20,
+      "foto": "https://nordicgreen.com.br/cdn/shop/files/232bfbe697dc5d16fc6c94a66bdeab32_9fc9bc92-31a9-4ae8-8880-1ced843394ea.jpg?v=1752779274"
+    },
+    "04_costela_de_adao": {
+      "nome": "Costela-de-Adão",
+      "cientifico": "Monstera deliciosa",
+      "descricao": "A queridinha do design de interiores, famosa por suas folhas grandes, recortadas e perfuradas. Precisa de espaço e de umidade, mas não gosta de sol direto. Seu crescimento é vigoroso e pode exigir um tutor.",
+      "dificuldade": "Média",
+      "agua": "Médio (Solo úmido)",
+      "luz": "Meia-sombra / Luz Difusa",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 7,
+      "foto": "https://www.jardineiro.net/wp-content/uploads/2013/08/monstera-deliciosa-25.jpg"
+    },
+    "05_peperomia": {
+      "nome": "Peperômia",
+      "cientifico": "Peperomia obtusifolia",
+      "descricao": "Planta compacta e fofa, segura para cães e gatos. Possui folhas gordinhas e verdes brilhantes, que parecem suculentas. Adapta-se bem a interiores iluminados, sendo uma ótima opção para mesas de centro.",
+      "dificuldade": "Médio",
+      "agua": "Moderada (1x sem)",
+      "luz": "Claridade sem sol",
+      "toxicidade": "Não tóxica",
+      "frequencia_rega": 5,
+      "foto": "https://www.jardineiro.net/wp-content/uploads/2025/04/peperomia-polybotrya-potted.jpg"
+    },
+    "06_ficus_lyrata": {
+      "nome": "Ficus Lyrata",
+      "cientifico": "Ficus lyrata",
+      "descricao": "Conhecida como Ficus-lira, é uma planta imponente com folhas grandes e brilhantes em formato de violino. Exige espaço e boa iluminação.",
+      "dificuldade": "Médio",
+      "agua": "Médio",
+      "luz": "Meia Sombra",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 7,
+      "foto": "https://cdn.awsli.com.br/2500x2500/1112/1112786/produto/52522052/8ca5fa9755.jpg"
+    },
+    "07_samambaia": {
+      "nome": "Samambaia",
+      "cientifico": "Nephrolepis exaltata",
+      "descricao": "Uma planta clássica para pendurar. Possui folhagem volumosa e 'descabelada'. Adora ambientes úmidos e protegidos do vento.",
+      "dificuldade": "Fácil",
+      "agua": "Alto",
+      "luz": "Meia sombra",
+      "toxicidade": "Não tóxica",
+      "frequencia_rega": 3,
+      "foto": "https://bepage.com.br/wp-content/uploads/2024/10/samambaia-americana-imensa-e-saudavel-1024x683.webp"
+    },
+    "08_lirio_da_paz": {
+      "nome": "Lírio da Paz",
+      "cientifico": "Spathiphyllum wallisii",
+      "descricao": "Famosa por ser 'dramática', suas folhas murcham visivelmente quando está com sede. Ótima para purificar o ar e floresce na sombra.",
+      "dificuldade": "Fácil",
+      "agua": "Médio",
+      "luz": "Sombra / Meia sombra",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 4,
+      "foto": "https://cdn.assets-casacor.tec.br/file/casacor-images-news/2021/06/l%C3%ADrio-da-paz.webp"
+    },
+    "09_cactos_suculentas": {
+      "nome": "Cacto e Suculentas",
+      "cientifico": "Cactaceae / Crassulaceae",
+      "descricao": "Plantas que armazenam água em suas estruturas. Ideais para varandas ensolaradas, pois precisam de sol direto para não estiolarem.",
+      "dificuldade": "Fácil",
+      "agua": "Baixo",
+      "luz": "Sol pleno",
+      "toxicidade": "Variável",
+      "frequencia_rega": 12,
+      "foto": "https://blog.lojasedmil.com.br/wp-content/uploads/2023/05/cuidar-de-suculentas-e-cactos.webp"
+    },
+    "10_bambu_da_sorte": {
+      "nome": "Bambu da Sorte",
+      "cientifico": "Dracaena sanderiana",
+      "descricao": "Muito resistente e flexível, é popular no Feng Shui. Pode ser cultivado tanto na terra quanto diretamente na água (hidroponia).",
+      "dificuldade": "Muito Fácil",
+      "agua": "Alto",
+      "luz": "Meia sombra",
+      "toxicidade": "Tóxica",
+      "frequencia_rega": 5,
+      "foto": "https://nordicgreen.com.br/cdn/shop/products/Bambu-da-sorte-Oslo-Cachepo-Pequeno-Branco.jpg?v=1737044664"
+    }
+  }
+}
